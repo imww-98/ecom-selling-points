@@ -1,0 +1,43 @@
+{
+  "_note": "以下槽位与字数上限为常见后台配置的默认值，上架前以商家后台提示为准；可直接修改本文件覆盖，也可以在调用时用 --platform / --min-images / --max-images / --max-title 临时覆盖。",
+  "jd": {
+    "label": "京东",
+    "title_max": 30,
+    "badge_max": 10,
+    "point_max": 20,
+    "image_min": 4,
+    "image_max": 9
+  },
+  "taobao": {
+    "label": "淘宝 / 天猫",
+    "title_max": 30,
+    "badge_max": 10,
+    "point_max": 20,
+    "image_min": 4,
+    "image_max": 5
+  },
+  "douyin": {
+    "label": "抖音商城",
+    "title_max": 30,
+    "badge_max": 10,
+    "point_max": 20,
+    "image_min": 4,
+    "image_max": 5
+  },
+  "pdd": {
+    "label": "拼多多",
+    "title_max": 30,
+    "badge_max": 10,
+    "point_max": 20,
+    "image_min": 4,
+    "image_max": 10
+  },
+  "default": {
+    "label": "通用",
+    "title_max": 30,
+    "badge_max": 10,
+    "point_max": 20,
+    "image_min": 4,
+    "image_max": 9
+  }
+}
